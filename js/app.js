@@ -10,6 +10,8 @@
   const $$ = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
 
   /* ── 2. Project Modal ───────────────────────────────────────── */
+  let lastFocused = null;
+
   window.openModalById = function(projectId) {
     if (!window.DATA || !DATA.projects) return;
     const project = DATA.projects.find(p => p.id === projectId);
@@ -53,11 +55,13 @@
       }<figcaption>${m.caption}</figcaption></figure>`)
       .join('');
 
+    lastFocused = document.activeElement;
     overlay.hidden = false;
     document.body.style.overflow = 'hidden';
     void overlay.offsetWidth;
     overlay.classList.add('open');
     $('#project-modal').scrollTop = 0;
+    $('#modal-close-btn').focus({ preventScroll: true });
   };
 
   function closeModal() {
@@ -65,6 +69,7 @@
     overlay.querySelectorAll('video').forEach(v => v.pause());
     overlay.classList.remove('open');
     document.body.style.overflow = '';
+    if (lastFocused) lastFocused.focus({ preventScroll: true });
     setTimeout(() => {
       overlay.hidden = true;
     }, 200);
@@ -82,7 +87,19 @@
     }
 
     document.addEventListener('keydown', (e) => {
+      if (!overlay || !overlay.classList.contains('open')) return;
       if (e.key === 'Escape') closeModal();
+
+      // Keep Tab inside the open pop-up
+      if (e.key === 'Tab') {
+        const items = $$('button, a[href], video[controls]', overlay).filter(el => el.offsetParent !== null);
+        const first = items[0], last = items[items.length - 1];
+        if (e.shiftKey && (document.activeElement === first || !overlay.contains(document.activeElement))) {
+          e.preventDefault(); last.focus();
+        } else if (!e.shiftKey && (document.activeElement === last || !overlay.contains(document.activeElement))) {
+          e.preventDefault(); first.focus();
+        }
+      }
     });
   }
 

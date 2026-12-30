@@ -60,7 +60,7 @@ window.DATA = {
       location: "London, UK",
       period: "February 2025 – Present",
       bullets: [
-        "Managing an interdisciplinary team of 30 students building a Mars rover and drone for the European Rover Challenge, using weekly meetings and lessons-learnt reviews to track progress.",
+        "Managing an interdisciplinary team of 30 students building a Mars rover and drone for the European Rover Challenge, using weekly meetings to track progress.",
         "Designing an autonomous drone to fly in a Martian environment, modelling the frame in Fusion 360 and using CFD in Ansys Fluent to justify propeller choices.",
         "Modelling control systems in Simulink, integrating ArUco marker detection to achieve landings on a 1 x 1 m pad with Raspberry Pi.",
         "Designed two PCBs in KiCad, for the battery-management and robotic-arm systems.",

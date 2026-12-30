@@ -924,6 +924,14 @@ footer {
   background-color: var(--bg-white);
 }
 
+/* Outline shown only when moving around with the keyboard */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+.modal:focus { outline: none; }
+
 /* Project media in pop-ups */
 .modal-media {
   display: grid;
