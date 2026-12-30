@@ -9,24 +9,6 @@
   const $ = (sel, ctx = document) => ctx.querySelector(sel);
   const $$ = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
 
-  /* ── 1. Check Project Images ──────────────────────────────────── */
-  function checkProjectImages() {
-    if (window.DATA && DATA.projects) {
-      DATA.projects.forEach(proj => {
-        if (proj.image) {
-          const testImg = new Image();
-          testImg.src = proj.image;
-          testImg.onload = function() {
-            const wrap = $(`#img-wrap-${proj.id}`);
-            if (wrap) {
-              wrap.innerHTML = `<img src="${proj.image}" alt="${proj.title}">`;
-            }
-          };
-        }
-      });
-    }
-  }
-
   /* ── 2. Project Modal ───────────────────────────────────────── */
   window.openModalById = function(projectId) {
     if (!window.DATA || !DATA.projects) return;
@@ -60,17 +42,27 @@
 
     const ghLink = $('#modal-project-github-link');
     if (ghLink) {
-      ghLink.href = project.githubUrl || 'https://github.com/rishitm05';
+      $('#modal-project-links').style.display = project.githubUrl ? '' : 'none';
+      if (project.githubUrl) ghLink.href = project.githubUrl;
     }
+
+    $('#modal-project-media').innerHTML = (project.media || [])
+      .map(m => `<figure>${m.video
+        ? `<video src="${m.video}" poster="${m.poster}" controls muted playsinline preload="none"></video>`
+        : `<a href="${m.src}" target="_blank" rel="noopener"><img src="${m.src}" alt="${m.caption}" loading="lazy"></a>`
+      }<figcaption>${m.caption}</figcaption></figure>`)
+      .join('');
 
     overlay.hidden = false;
     document.body.style.overflow = 'hidden';
     void overlay.offsetWidth;
     overlay.classList.add('open');
+    $('#project-modal').scrollTop = 0;
   };
 
   function closeModal() {
     const overlay = $('#project-modal-overlay');
+    overlay.querySelectorAll('video').forEach(v => v.pause());
     overlay.classList.remove('open');
     document.body.style.overflow = '';
     setTimeout(() => {
@@ -150,7 +142,6 @@
 
   /* ── Bootstrapping ──────────────────────────────────────────── */
   document.addEventListener('DOMContentLoaded', () => {
-    checkProjectImages();
     initModal();
     initNavObserver();
     initCopyEmail();

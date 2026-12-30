@@ -2,27 +2,25 @@
    data.js — Centralised portfolio data for Rishit Madireddy
    ============================================================ */
 
-const DATA = {
+window.DATA = {
 
   /* ── Profile ─────────────────────────────────────────────── */
   profile: {
     name: "Rishit Madireddy",
-    aboutLead: "Third-year Mechanical Engineering student at UCL and 2022 Arkwright Engineering Scholar with experience at Boeing as an Aerodynamics Engineering Intern and a virtual internship at GE Aerospace.",
-    aboutBody: "Skilled in CAD, CFD, MATLAB/Simulink and Python, demonstrated in industry and projects such as a PID-tuned quadcopter, EV charging device and wind turbine. Currently serving as Lead Drone Engineer at UCL Rover Team for aerodynamics and autonomous subsystems with further expertise in mechanical design, testing and systems engineering.",
+    aboutLead: "I'm a third-year Mechanical Engineering student at UCL who likes designing, building and testing things that fly. Last summer I was an Aerodynamics Engineering Intern at Boeing, working on CFD, wind-tunnel testing and Python tools.",
+    aboutBody: "I'm now Lead Drone Engineer and Team Manager at UCL Rover Team, where I manage an interdisciplinary team of 30 students, and I'm studying slat-bracket flow separation for my university project. I'm also a 2022 Arkwright Engineering Scholar.",
     email: "rmadireddy05@gmail.com",
-    phone: "+44 7459 110597",
     location: "London, UK",
     clearance: "UK BPSS Cleared",
-    cvPath: "Rishit_Madireddy_CV.pdf",
     github: "https://github.com/rishitm05",
-    linkedin: "https://www.linkedin.com/in/rishit-madireddy/"
+    linkedin: "https://www.linkedin.com/in/rishit-madireddy-6a87a0255"
   },
 
   /* ── Education ───────────────────────────────────────────── */
   education: {
-    course: "3rd Year – MEng Mechanical Engineering with Year in Industry, Minor in Robotics",
+    course: "3rd Year – MEng Mechanical Engineering, Minor in Robotics",
     institution: "University College London (UCL)",
-    period: "2024 – 2029 (Expected)",
+    period: "2024 – 2028 (Expected)",
     grade: "First Class with Honours (On Track)",
     scholarship: "2022 Arkwright Engineering Scholar",
     modules: [
@@ -47,13 +45,13 @@ const DATA = {
       location: "Farnborough, UK",
       period: "June 2026 – September 2026",
       bullets: [
-        "Contributed to development of SPOD/DMD Python package for post-processing of URANS simulations on NASA CRM model.",
-        "Conducted ground-plane (GP) characterisation study to investigate the effect of GP size on ground effect in wind-tunnel.",
-        "Modelled watertight aircraft and GP geometries in CATIA V5, prepared HeldenMesh meshes and used automated CFD solver.",
-        "Participated in technical design reviews with Chief Engineers and presented findings on transonic buffet and SBLI seen in Tecplot.",
-        "Supported wind tunnel testing of Check Standard Model, validating results up to M0.32 at 3 bar for increased Reynolds number."
+        "Contributed to a Python package for SPOD/DMD modal analysis, used to post-process URANS simulations of the NASA Common Research Model (CRM).",
+        "Investigated transonic buffet and shock-wave/boundary-layer interaction, presenting findings to Chief Engineers in technical design reviews.",
+        "Conducted a ground-plane CFD study to investigate how ground-plane size influences the ground effect measured in wind-tunnel testing.",
+        "Modelled watertight geometries in CATIA V5, refined meshes in HeldenMesh and ran cases through an automated in-house CFD solver.",
+        "Supported low-speed wind-tunnel testing up to M0.32 at 3 bar, validating results against historical data to assess repeatability and identify anomalies."
       ],
-      skills: ["CATIA V5", "HeldenMesh", "CFD", "Tecplot", "Git", "Linux", "Python", "SPOD / DMD", "Wind Tunnel Testing"]
+      skills: ["CATIA V5", "HeldenMesh", "CFD", "Tecplot", "Git", "Linux", "Python", "SPOD / DMD", "Wind-Tunnel Testing"]
     },
     {
       id: "ucl-rover",
@@ -62,11 +60,14 @@ const DATA = {
       location: "London, UK",
       period: "February 2025 – Present",
       bullets: [
-        "Designing autonomous drone to fly in Martian environment, modelling frame in Fusion and conducting CFD on props in ANSYS.",
-        "Modelling control systems in Simulink, integrating ArUco marker detection to achieve landings on 1 x 1 m pad with Raspberry Pi.",
-        "Increased accuracy of robotic arm by 25% by programming calibration sequence on microcontrollers (ESP32 and Arduino Mega)."
+        "Managing an interdisciplinary team of 30 students building a Mars rover and drone for the European Rover Challenge, using weekly meetings and lessons-learnt reviews to track progress.",
+        "Designing an autonomous drone to fly in a Martian environment, modelling the frame in Fusion 360 and using CFD in Ansys Fluent to justify propeller choices.",
+        "Modelling control systems in Simulink, integrating ArUco marker detection to achieve landings on a 1 x 1 m pad with Raspberry Pi.",
+        "Designed two PCBs in KiCad, for the battery-management and robotic-arm systems.",
+        "Tested six brushless steering motors and reflashed their speed controllers to fix malfunctions on the rover.",
+        "Increased accuracy of the robotic arm by 25% by programming its calibration sequence on ESP32 and Arduino Mega microcontrollers."
       ],
-      skills: ["Fusion 360", "ANSYS", "CFD", "MATLAB", "Simulink", "Raspberry Pi", "ArUco Vision", "ESP32", "Arduino Mega"]
+      skills: ["Team Management", "Fusion 360", "Ansys Fluent", "CFD", "Simulink", "KiCad", "Raspberry Pi", "ArUco Vision", "ESP32", "Arduino Mega"]
     },
     {
       id: "ge-aerospace",
@@ -86,121 +87,303 @@ const DATA = {
   /* ── Projects (No Dates, Direct GitHub Links) ─────────────── */
   projects: [
     {
-      id: "quadcopter",
-      title: "PID-Tuned Quadcopter",
-      subtitle: null,
-      category: "Robotics & Controls",
-      shortDesc: "High-performance custom 5-inch aerobatic quadcopter with CNC-machined CFRP airframe, dynamic Simulink modelling, and toroidal propeller CFD.",
-      bullets: [
-        "Designed and assembled 5-inch quadcopter using CNC-machined CFRP plates and 1750KV motors to achieve T/W ratio of 8:1.",
-        "Reduced oscillations by 40% by modelling PID control loops in Simulink and tuned in Betaflight to achieve stable flight dynamics.",
-        "Minimised form drag by performing CFD on varying pitch angles of 3/4-blade toroidal propellers in Fusion 360 and Ansys Fluent."
+      "id": "slat-bracket",
+      "title": "Slat-Bracket Flow Separation CFD Study",
+      "subtitle": "University Project | In Progress",
+      "category": "Aerodynamics & CFD",
+      "shortDesc": "How the brackets that hold a wing's slats affect flow separation and stall, using the CRM-HLS high-lift wing from the 6th AIAA High Lift Prediction Workshop (HLPW-6).",
+      "bullets": [
+        "Ran a 25.4M-cell RANS baseline in Ansys Fluent (k-ω SST) on UCL's department cluster to prove the workflow, post-processing in Tecplot.",
+        "Investigating how slat-bracket geometry drives upper-surface separation, stall behaviour and maximum lift.",
+        "Next: running the baseline at a higher angle of attack to compare lift and drag with HLPW-6 workshop data.",
+        "Planned: PyFluent parametric sweeps to compare bracket geometries using skin-friction and pressure data."
       ],
-      skills: ["Simulink", "Betaflight", "Ansys Fluent", "Fusion 360", "CNC CFRP", "PID Tuning"],
-      iconClass: "fa-solid fa-drone",
-      image: "images/projects/quadcopter.png",
-      githubUrl: "https://github.com/rishitm05/PID-Tuned-Quadcopter"
+      "skills": [
+        "Ansys Fluent",
+        "CFD",
+        "Tecplot",
+        "HPC",
+        "Linux",
+        "PyFluent (planned)"
+      ],
+      "image": "images/projects/slat-bracket.svg",
+      "githubUrl": null,
+      "media": []
     },
     {
-      id: "imeche-ev",
-      title: "Automated EV Charging Device",
-      subtitle: "IMechE Design Challenge",
-      category: "Mechanical & CAD",
-      shortDesc: "Autonomous wall-detecting docking vehicle engineered with FEA-tested chassis and Python spring compression mechanics for the IMechE Design Challenge.",
-      bullets: [
-        "Co-led a team of 5 to build a device that travels forward, detects a wall and returns using mechanisms and analogue circuitry.",
-        "Modelled chassis and powertrain using Fusion 360, producing engineering drawings and evaluated using FEA (Safety Factor > 6).",
-        "Developed numerical model in Python to measure spring compressions under load, giving an ideal spring constant of 560 N/m.",
-        "Underwent design review, clarifying material choices for frame and design process behind spring-lead-screw mechanism."
+      "id": "quadcopter",
+      "title": "PID-Tuned Quadcopter",
+      "subtitle": null,
+      "category": "Robotics & Controls",
+      "shortDesc": "A 5-inch quadcopter I designed, built, tuned and flew, along with CFD and testing of different propellers.",
+      "bullets": [
+        "Designed and assembled a 5-inch quadcopter using CNC-machined CFRP plates and 1750KV motors to achieve a thrust-to-weight ratio of 8:1.",
+        "Reduced oscillations by 40% by modelling PID control loops in Simulink and tuning in Betaflight.",
+        "Tested the propulsion system across four motors through bench and flight trials, with a flight time of around 10 minutes.",
+        "Set up failsafes including GPS auto-land, a kill switch and battery voltage monitoring.",
+        "Compared tri-blade and toroidal propellers in Ansys Fluent at varying pitch angles to reduce form drag and tip vortices.",
+        "3D-printed the toroidal propellers in PLA for flight testing. They fractured at the hub at higher speeds, so the next step is a tougher material such as PETG with higher infill."
       ],
-      skills: ["Fusion 360", "FEA", "Python 3", "Analogue Circuitry", "Mechanism Design", "Prototyping"],
-      iconClass: "fa-solid fa-charging-station",
-      image: "images/projects/imeche-ev.png",
-      githubUrl: "https://github.com/rishitm05/IMechE-Design-Challenge-Automated-EV-Charging-Device"
+      "skills": [
+        "Simulink",
+        "Betaflight",
+        "Ansys Fluent",
+        "Fusion 360",
+        "CNC CFRP",
+        "PID Tuning",
+        "3D Printing"
+      ],
+      "image": "images/projects/quadcopter.jpg",
+      "githubUrl": "https://github.com/rishitm05/PID-Tuned-Quadcopter",
+      "media": [
+        {
+          "video": "media/quadcopter-flight.mp4",
+          "poster": "images/projects/quadcopter-flight-poster.jpg",
+          "caption": "Early flight test"
+        },
+        {
+          "src": "images/projects/quadcopter-electronics.jpg",
+          "caption": "55A speed controller fitted in the carbon-fibre frame"
+        },
+        {
+          "src": "images/projects/quadcopter-cfd.jpg",
+          "caption": "Tri-blade propeller velocity contours (Ansys Fluent)"
+        },
+        {
+          "src": "images/projects/toroidal-cfd.jpg",
+          "caption": "Toroidal propeller pressure (left) and velocity (right) contours"
+        },
+        {
+          "src": "images/projects/toroidal-failure.jpg",
+          "caption": "Printed toroidal propellers, showing the hub fractures"
+        }
+      ]
     },
     {
-      id: "wind-turbine",
-      title: "Portable High-Efficiency Wind Turbine",
-      subtitle: "UCL Autodesk Mechathon",
-      category: "Aerodynamics & CFD",
-      shortDesc: "UCL Autodesk Mechathon (4th Place overall) — custom aerodynamic blade profiling, RPM and power output CFD simulations, and automated G-code manufacturing.",
-      bullets: [
-        "Competed in a multidisciplinary team of 7 to build a portable wind turbine optimised for power output, coming 4th overall.",
-        "Modelled blade profiles in Fusion 360 and used Ansys Fluent to simulate maximum RPM and estimate power output.",
-        "3D-printed turbine blades and modified G-code to automate the process and laser-cut an acrylic-plywood base."
+      "id": "imeche-ev",
+      "title": "Automated EV Charging Device",
+      "subtitle": "IMechE Design Challenge",
+      "category": "Mechanical & CAD",
+      "shortDesc": "A device that drives forward, detects a wall and returns to its start point, using only mechanisms and analogue electronics.",
+      "bullets": [
+        "Co-led a team of 5 through design, build, testing and a design review.",
+        "Modelled the chassis and powertrain in Fusion 360, producing engineering drawings and evaluating the design using FEA (safety factor > 6).",
+        "Developed a numerical model in Python to measure spring compression under load, giving an ideal spring constant of 560 N/m.",
+        "Explained the choice of frame material and the design of the spring and lead-screw mechanism at the design review."
       ],
-      skills: ["Fusion 360", "Ansys Fluent", "3D Printing", "G-Code", "Laser Cutting", "Aerodynamics"],
-      iconClass: "fa-solid fa-wind",
-      image: "images/projects/wind-turbine.png",
-      githubUrl: "https://github.com/rishitm05/UCL-Autodesk-Mechathon-Portable-Wind-Turbine"
+      "skills": [
+        "Fusion 360",
+        "FEA",
+        "Python",
+        "Prototyping",
+        "Mechanism Design",
+        "Analogue Circuitry"
+      ],
+      "image": "images/projects/imeche-ev.jpg",
+      "githubUrl": "https://github.com/rishitm05/IMechE-Design-Challenge-Automated-EV-Charging-Device",
+      "media": [
+        {
+          "src": "images/projects/imeche-ev-build.jpg",
+          "caption": "Prototype during assembly"
+        },
+        {
+          "video": "media/imeche-ev-axle-test.mp4",
+          "poster": "images/projects/imeche-ev-axle-test-poster.jpg",
+          "caption": "Lead-screw and axle test"
+        },
+        {
+          "src": "images/projects/imeche-ev-wheels.jpg",
+          "caption": "Wheel and axle mounts"
+        },
+        {
+          "src": "images/projects/imeche-ev-circuit.jpg",
+          "caption": "Control circuit"
+        }
+      ]
     },
     {
-      id: "cricket-scoreboard",
-      title: "Electronic Cricket Scoreboard",
-      subtitle: null,
-      category: "Electronics & PCB Design",
-      shortDesc: "Designed and built an electronic cricket scoreboard to track runs and wickets for cricket matches with cascading 4026 decade counters and custom PCB layout.",
-      bullets: [
-        "Designed and built an electronic cricket scoreboard to track runs and wickets for cricket matches.",
-        "Used astable and monostable circuits to increment values on 7-segment displays with cascading 4026s.",
-        "Tested circuit on breadboards and effectively documented the entire design process.",
-        "Converted CircuitWizard Schematic to Fusion 360 and designed a functioning PCB for easy scoring."
+      "id": "wind-turbine",
+      "title": "Portable Wind Turbine",
+      "subtitle": "UCL Autodesk Mechathon | 4th Place",
+      "category": "Aerodynamics & CFD",
+      "shortDesc": "A small wind turbine designed to be portable and produce as much power as possible, built by a team of 7.",
+      "bullets": [
+        "Modelled the blade profiles in Fusion 360 and used Ansys Fluent to simulate maximum RPM and estimate power output.",
+        "3D-printed the blades using modified G-code to automate the process.",
+        "Laser-cut an acrylic-plywood base."
       ],
-      skills: ["Fusion 360", "PCB Design", "CircuitWizard", "4026 ICs", "Analogue Circuitry", "Prototyping"],
-      iconClass: "fa-solid fa-microchip",
-      image: "images/projects/cricket-scoreboard.png",
-      githubUrl: "https://github.com/rishitm05/Electronic-Scoreboard"
+      "skills": [
+        "Fusion 360",
+        "Ansys Fluent",
+        "3D Printing",
+        "G-Code",
+        "Laser Cutting",
+        "Aerodynamics"
+      ],
+      "image": "images/projects/wind-turbine.jpg",
+      "githubUrl": "https://github.com/rishitm05/UCL-Autodesk-Mechathon-Portable-Wind-Turbine",
+      "media": [
+        {
+          "video": "media/wind-turbine-test.mp4",
+          "poster": "images/projects/wind-turbine-test-poster.jpg",
+          "caption": "Blades spinning during a test"
+        },
+        {
+          "src": "images/projects/wind-turbine-side.jpg",
+          "caption": "Side view with the gearbox and generator"
+        },
+        {
+          "src": "images/projects/wind-turbine-cad.jpg",
+          "caption": "CAD model"
+        }
+      ]
     },
     {
-      id: "lap-counter",
-      title: "Lap Counter for Scalextric Racetrack",
-      subtitle: null,
-      category: "Embedded Systems & Assembly",
-      shortDesc: "Programmed a PIC16F84A microcontroller in Assembly (ASM) to deliver accurate motion-sensing lap counting, countdown sequencing, and completion indicators.",
-      bullets: [
-        "Programmed a PIC16F84A microcontroller in Assembly (ASM) to count laps for an RC car Scalextric track.",
-        "Implemented a countdown sequence with LEDs and monitored input signals to track lap progress.",
-        "Designed the system to increment the lap count and update memory upon detecting motion in sensors.",
-        "Configured the display of lap counts on a 7-segment display and incorporated a flashing LED to indicate race completion.",
-        "Created a reliable race system with internal logic to handle signal delays and accurate lap counting."
+      "id": "cricket-scoreboard",
+      "title": "Electronic Cricket Scoreboard",
+      "subtitle": null,
+      "category": "Electronics & PCB Design",
+      "shortDesc": "An electronic scoreboard that tracks runs and wickets, taken from breadboard to PCB design.",
+      "bullets": [
+        "Used astable and monostable circuits to increment values on 7-segment displays with cascading 4026 counters.",
+        "Converted the CircuitWizard schematic to Fusion 360 and designed a PCB.",
+        "Tested the circuit on breadboards and documented the full design process."
       ],
-      skills: ["Assembly (ASM)", "PIC16F84A", "Microcontrollers", "Embedded Systems", "Sensor Integration", "Logic Design"],
-      iconClass: "fa-solid fa-stopwatch",
-      image: "images/projects/lap-counter.png",
-      githubUrl: "https://github.com/rishitm05/RC-Car-Lap-Counter"
+      "skills": [
+        "Fusion 360",
+        "PCB Design",
+        "CircuitWizard",
+        "Prototyping",
+        "4026 ICs"
+      ],
+      "image": "images/projects/cricket-scoreboard.jpg",
+      "githubUrl": "https://github.com/rishitm05/Electronic-Scoreboard",
+      "media": [
+        {
+          "src": "images/projects/cricket-scoreboard-pcb.jpg",
+          "caption": "PCB layout"
+        },
+        {
+          "src": "images/projects/cricket-scoreboard-render.jpg",
+          "caption": "PCB render"
+        }
+      ]
     },
     {
-      id: "plant-watering",
-      title: "Automated Plant Watering System",
-      subtitle: "Arkwright Engineering Scholarship 2022",
-      category: "Mechatronics & Embedded Systems",
-      shortDesc: "Developed an autonomous plant irrigation system leveraging soil moisture and thermal telemetry with dynamic negative feedback op-amp control.",
-      bullets: [
-        "Developed an automatic watering system using soil moisture and temperature sensors to maintain optimal conditions for the plant.",
-        "Designed op-amp comparator circuits to adjust water levels dynamically, using negative feedback.",
-        "Prototyped the system on breadboards and CAD tools (Fusion 360, SketchUp, CircuitWizard, Altium CircuitMaker 2) to design a housing and PCB.",
-        "Ensured system reliability by extensively testing each subsystem against calibrated values."
+      "id": "lap-counter",
+      "title": "Lap Counter for Scalextric Racetrack",
+      "subtitle": null,
+      "category": "Embedded Systems & Assembly",
+      "shortDesc": "A lap counter for a Scalextric track, programmed in Assembly on a PIC16F84A microcontroller.",
+      "bullets": [
+        "Programmed a countdown sequence with LEDs and monitored the input signals to track lap progress.",
+        "Set the lap count to increase and update in memory each time the sensor detects motion.",
+        "Displayed the lap count on a 7-segment display, with a flashing LED at the end of the race.",
+        "Handled signal delays so that laps are counted accurately."
       ],
-      skills: ["Fusion 360", "PCB Design", "Op-Amp Comparators", "Sensors", "Altium CircuitMaker", "CircuitWizard", "Prototyping"],
-      iconClass: "fa-solid fa-seedling",
-      image: "images/projects/plant-watering.png",
-      githubUrl: "https://github.com/rishitm05/Automatic-Plant-Watering-System"
+      "skills": [
+        "Assembly (ASM)",
+        "PIC16F84A",
+        "Microcontrollers",
+        "Sensors"
+      ],
+      "image": "images/projects/lap-counter.jpg",
+      "githubUrl": "https://github.com/rishitm05/RC-Car-Lap-Counter",
+      "media": [
+        {
+          "src": "images/projects/lap-counter-circuit.jpg",
+          "caption": "Circuit diagram"
+        },
+        {
+          "src": "images/projects/lap-counter-flow.jpg",
+          "caption": "Program flowchart"
+        }
+      ]
+    },
+    {
+      "id": "plant-watering",
+      "title": "Automated Plant Watering System",
+      "subtitle": "Arkwright Engineering Scholarship 2022",
+      "category": "Mechatronics & Embedded Systems",
+      "shortDesc": "A system that waters a plant automatically, based on soil-moisture and temperature readings.",
+      "bullets": [
+        "Designed op-amp comparator circuits that adjust the water supply using negative feedback.",
+        "Prototyped on breadboards, then designed a housing and PCB using Fusion 360, SketchUp and Altium CircuitMaker 2.",
+        "Tested each subsystem against calibrated values."
+      ],
+      "skills": [
+        "Fusion 360",
+        "PCB Design",
+        "Op-Amps",
+        "Sensors",
+        "Altium CircuitMaker",
+        "CircuitWizard"
+      ],
+      "image": "images/projects/plant-watering.jpg",
+      "githubUrl": "https://github.com/rishitm05/Automatic-Plant-Watering-System",
+      "media": [
+        {
+          "src": "images/projects/plant-watering-annotated.jpg",
+          "caption": "Annotated prototype"
+        },
+        {
+          "src": "images/projects/plant-watering-pcb.jpg",
+          "caption": "PCB layout"
+        },
+        {
+          "src": "images/projects/plant-watering-housing.jpg",
+          "caption": "Housing design"
+        }
+      ]
     }
   ],
 
-  /* ── Technical Skills (Exact CV format) ──────────────────── */
+  /* ── Technical Skills ──────────────────── */
   skillsCategories: [
     {
-      category: "Engineering & Analysis",
-      skills: ["CAD", "CFD", "FEA", "Meshing", "Thermodynamics", "Fluid Mechanics", "Control Systems", "Mechanical Design"]
+      "category": "Engineering & Analysis",
+      "skills": [
+        "Aerodynamics",
+        "CFD",
+        "Meshing",
+        "Wind-Tunnel Testing",
+        "CAD",
+        "FEA",
+        "Thermodynamics",
+        "Fluid Mechanics",
+        "Control Systems",
+        "Mechanical Design"
+      ]
     },
     {
-      category: "Manufacturing & Prototyping",
-      skills: ["CNC Machining", "3D Printing", "Laser Cutting", "RoboDK", "Prototyping", "Manufacturing Processes"]
+      "category": "Manufacturing & Prototyping",
+      "skills": [
+        "CNC Machining",
+        "3D Printing",
+        "Laser Cutting",
+        "RoboDK",
+        "Prototyping",
+        "Manufacturing Processes"
+      ]
     },
     {
-      category: "Software & Tools",
-      skills: ["CATIA V5", "Fusion 360", "ANSYS", "HeldenMesh", "Tecplot", "Git", "Linux", "Python", "MATLAB", "Simulink", "MS Office"]
+      "category": "Software & Tools",
+      "skills": [
+        "CATIA V5",
+        "Fusion 360",
+        "Ansys Fluent",
+        "PyFluent",
+        "HeldenMesh",
+        "Tecplot",
+        "Python",
+        "MATLAB",
+        "Simulink",
+        "Betaflight",
+        "KiCad",
+        "Git",
+        "Linux",
+        "HPC"
+      ]
     }
   ]
 };

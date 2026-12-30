@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Arial, sans-serif">
+<rect width="640" height="400" fill="#f0f7ff"/>
+<g stroke="#7dc4ea" stroke-width="2.5" fill="none" stroke-linecap="round">
+<path d="M20 110C120 105 170 85 260 88S480 120 620 150"/><path d="M20 145C90 140 130 112 200 112S420 128 620 185"/>
+<path d="M20 275C120 285 260 272 400 272S540 300 620 330"/><path d="M20 310C140 318 300 306 420 306S560 335 620 360"/></g>
+<g stroke="#f08a4b" stroke-width="2.5" fill="none" stroke-linecap="round">
+<path d="M235 142c14-12 28 2 17 11s-23-2-14-9"/><path d="M285 141c16-14 33 2 20 13s-27-3-16-11"/><path d="M345 147c18-15 37 2 22 14s-30-3-18-12"/><path d="M412 160c19-16 40 2 24 16s-33-3-20-13"/></g>
+<path d="M172 215C172 180 205 164 260 166C350 168 430 184 492 214C440 226 330 236 240 236C196 236 172 232 172 215Z" fill="#0f172a"/>
+<path d="M92 218C96 172 130 146 182 150C152 160 134 182 128 212C118 226 94 232 92 218Z" fill="#0284c7"/>
+<path d="M500 222C522 214 548 232 582 272C548 262 514 250 500 222Z" fill="#0284c7"/>
+<path d="M134 188L186 200" stroke="#f08a4b" stroke-width="9" stroke-linecap="round"/>
+<g font-size="17" fill="#0f172a"><text x="70" y="256">Slat</text><text x="296" y="208" fill="#fff">Main wing</text><text x="545" y="222">Flap</text><text x="122" y="296" fill="#c2561b">Slat bracket</text><path d="M160 280V204" stroke="#c2561b" stroke-width="1.5"/><text x="300" y="66" fill="#c2561b">Separated flow</text></g>
+<text x="20" y="384" font-size="14" fill="#475569">Simplified sketch, not a CFD result</text></svg>

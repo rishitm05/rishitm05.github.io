@@ -599,7 +599,7 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 16px;
+  cursor: pointer;
   background: linear-gradient(135deg, #f0f7ff 0%, #e0f2fe 100%);
   border-bottom: 1px solid var(--line);
   position: relative;
@@ -607,9 +607,9 @@ img {
 }
 
 .project-card-img-wrap img {
-  max-width: 90%;
-  max-height: 90%;
-  object-fit: contain;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
   transition: transform 0.3s ease;
 }
 
@@ -922,6 +922,30 @@ footer {
   padding: 28px var(--pad-x);
   border-top: 1px solid var(--line);
   background-color: var(--bg-white);
+}
+
+/* Project media in pop-ups */
+.modal-media {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+.modal-media:empty { display: none; }
+.modal-media figure { margin: 0; }
+.modal-media img,
+.modal-media video {
+  width: 100%;
+  height: 210px;
+  object-fit: contain;
+  display: block;
+  background: #f0f7ff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.modal-media figcaption {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 6px;
 }
 
 /* Responsive */
