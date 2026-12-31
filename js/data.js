@@ -88,7 +88,7 @@ window.DATA = {
   projects: [
     {
       "id": "slat-bracket",
-      "dates": "2026 – Present",
+      "dates": "Oct 2026 – Present",
       "title": "Slat-Bracket Flow Separation CFD Study",
       "subtitle": "University Project | In Progress",
       "category": "Aerodynamics & CFD",

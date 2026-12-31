@@ -30,7 +30,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Clean White & Light Blue Stylesheet -->
-    <link rel="stylesheet" href="css/style.css?v=20261231b">
+    <link rel="stylesheet" href="css/style.css?v=20261231c">
 </head>
 <body>
 
@@ -43,9 +43,9 @@
             </a>
             <nav class="nav-links">
                 <a href="#about" class="jump-pill">About</a>
+                <a href="#education" class="jump-pill">Education</a>
                 <a href="#projects" class="jump-pill">Projects</a>
                 <a href="#experience" class="jump-pill">Experience</a>
-                <a href="#education" class="jump-pill">Education</a>
                 <a href="#skills" class="jump-pill">Skills</a>
                 <a href="#contact" class="jump-pill">Contact</a>
                 <a href="Rishit_Madireddy_CV.pdf?v=20261230" target="_blank" class="btn-cv-nav">
@@ -58,7 +58,7 @@
     <main>
         <!-- Hero Section -->
         <section class="section-bleed" id="hero" style="background: linear-gradient(180deg, #ffffff 0%, #f0f7ff 100%); border-bottom: 1px solid var(--line);">
-            <div class="page-container hero-grid">
+            <div class="page-container hero-centre">
                 <div>
                 <h1 class="hero-h1 mb-4" id="hero-name">Rishit Madireddy</h1>
                 <p class="lead-p mb-6" id="hero-tagline">Mechanical Engineering student at UCL | Experience in aerodynamics, CFD and drones</p>
@@ -75,12 +75,11 @@
                     <a href="https://github.com/rishitm05" target="_blank" rel="noopener noreferrer" class="pill-btn">
                         <i class="fa-brands fa-github"></i> GitHub Profile ↗
                     </a>
+                    <a href="https://www.linkedin.com/in/rishit-madireddy-6a87a0255" target="_blank" rel="noopener noreferrer" class="pill-btn">
+                        <i class="fa-brands fa-linkedin"></i> LinkedIn Profile ↗
+                    </a>
                 </div>
                 </div>
-                <figure class="hero-photo">
-                    <img src="images/projects/quadcopter.jpg" alt="The 5-inch carbon-fibre quadcopter I designed and built">
-                    <figcaption>The 5-inch quadcopter I designed, built and flew</figcaption>
-                </figure>
             </div>
         </section>
 
@@ -130,8 +129,57 @@
             </div>
         </section>
 
+        <!-- EDUCATION Section -->
+        <section class="section-bleed section-alt" id="education">
+            <div class="page-container">
+                <div class="mb-10 border-b pb-6">
+                    <h2 class="section-title-h2">Education</h2>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-header-col mb-4">
+                        <h3 class="item-h3" style="font-size: 21px;" id="edu-course">
+                            3rd Year – MEng Mechanical Engineering, Minor in Robotics
+                        </h3>
+                        <p class="body-p font-semibold" style="color: var(--primary); margin-top: 2px;" id="edu-institution">
+                            University College London (UCL)
+                        </p>
+                        <p class="mono-accent" style="font-size: 13px; margin-top: 2px;" id="edu-period">
+                            2024 – 2028 (Expected)
+                        </p>
+                    </div>
+
+                    <div class="flex flex-wrap gap-3 items-center mb-6">
+                        <span class="pill-chip pill-chip--blue" id="edu-grade">
+                            <i class="fa-solid fa-graduation-cap"></i> First Class with Honours (On Track)
+                        </span>
+                        <span class="pill-chip" id="edu-scholarship">
+                            <i class="fa-solid fa-award"></i> 2022 Arkwright Engineering Scholar
+                        </span>
+                    </div>
+
+                    <div class="border-t pt-4">
+                        <span class="mono-label" style="color: var(--ink); font-weight: 700; display: block; margin-bottom: 8px;">
+                            Relevant Modules:
+                        </span>
+                        <div class="module-pills-container" id="modules-list">
+                            <span class="module-pill">Dynamics and Control</span>
+                            <span class="module-pill">Mathematical Modelling and Analysis</span>
+                            <span class="module-pill">Thermodynamics and Fluid Mechanics</span>
+                            <span class="module-pill">Mechanics of Solids</span>
+                            <span class="module-pill">Manufacturing and Design</span>
+                            <span class="module-pill">Engineering Materials</span>
+                            <span class="module-pill">Instrumentation</span>
+                            <span class="module-pill">Design and Professional Skills</span>
+                            <span class="module-pill">Robotics and Machine Learning</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- PROJECTS Section (featured) -->
-        <section class="section-bleed section-alt" id="projects">
+        <section class="section-bleed" id="projects">
             <div class="page-container">
                 <div class="mb-10 border-b pb-6">
                     <h2 class="section-title-h2">Featured Projects</h2>
@@ -148,7 +196,7 @@
                                     <span class="mono-accent" style="font-size: 10px;">Aerodynamics &amp; CFD</span>
                                     <h3 class="project-card-title" onclick="openModalById('slat-bracket')">Slat-Bracket Flow Separation CFD Study</h3>
                                     <span class="project-card-subtitle">University Project | In Progress</span>
-                                    <span class="project-card-date">2026 – Present</span>
+                                    <span class="project-card-date">Oct 2026 – Present</span>
                                 </div>
                                 <p class="project-card-desc">How the brackets that hold a wing's slats affect flow separation and stall, using the CRM-HLS high-lift wing from the 6th AIAA High Lift Prediction Workshop (HLPW-6).</p>
                                 <dl class="project-stats">
@@ -178,7 +226,7 @@
 
                     <article class="project-card project-card--featured">
                         <div class="project-card-img-wrap" id="img-wrap-quadcopter" onclick="openModalById('quadcopter')">
-                            <img src="images/projects/quadcopter-electronics.jpg" alt="Top view of the quadcopter frame and speed controller" loading="lazy">
+                            <img src="images/projects/quadcopter.jpg" alt="PID-Tuned Quadcopter" loading="lazy">
                         </div>
                         <div class="project-card-body">
                             <div>
@@ -236,7 +284,7 @@
                                 <dl class="project-stats">
                                     <div><dt>&gt; 6</dt><dd>FEA safety factor</dd></div>
                                     <div><dt>12 s</dt><dd>timed wall contact</dd></div>
-                                    <div><dt>0</dt><dd>microcontrollers used</dd></div>
+                                    <div><dt>1.12 kg</dt><dd>total weight</dd></div>
                                 </dl>
                                 <ul class="project-card-bullets">
                                     <li>Co-led a team of 5 through design, build, testing and a design review.</li>
@@ -264,13 +312,53 @@
                             <span class="pill-chip">Prototyping</span>
                         </div>
                     </article>
+
+                    <article class="project-card project-card--featured">
+                        <div class="project-card-img-wrap" id="img-wrap-wind-turbine" onclick="openModalById('wind-turbine')">
+                            <img src="images/projects/wind-turbine.jpg" alt="Portable Wind Turbine" loading="lazy">
+                        </div>
+                        <div class="project-card-body">
+                            <div>
+                                <div class="project-card-header">
+                                    <span class="mono-accent" style="font-size: 10px;">Aerodynamics &amp; CFD</span>
+                                    <h3 class="project-card-title" onclick="openModalById('wind-turbine')">Portable Wind Turbine</h3>
+                                    <span class="project-card-subtitle">UCL Autodesk Mechathon | 4th Place</span>
+                                    <span class="project-card-date">Jan 2025</span>
+                                </div>
+                                <p class="project-card-desc">A small wind turbine designed to be portable and produce as much power as possible, built by a team of 7.</p>
+                                <dl class="project-stats">
+                                    <div><dt>4th</dt><dd>place overall</dd></div>
+                                    <div><dt>1:6</dt><dd>approximate gearbox ratio</dd></div>
+                                    <div><dt>7</dt><dd>people in the team</dd></div>
+                                </dl>
+                                <ul class="project-card-bullets">
+                                    <li>Modelled the blade profiles in Fusion 360 and used Ansys Fluent to simulate maximum RPM and estimate power output.</li>
+                                    <li>3D-printed the blades using modified G-code to automate the process.</li>
+                                </ul>
+                            </div>
+                            <div class="flex justify-between items-center" style="margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line);">
+                                <button type="button" onclick="openModalById('wind-turbine')" style="border: none; background: none; font-family: var(--font-mono); font-size: 11px; color: var(--primary); font-weight: 700; cursor: pointer; padding: 0;">
+                                    View details &rarr;
+                                </button>
+                                <a href="https://github.com/rishitm05/UCL-Autodesk-Mechathon-Portable-Wind-Turbine" target="_blank" rel="noopener noreferrer" class="pill-chip pill-chip--blue" style="font-size: 10.5px; text-decoration: none;">
+                                    <i class="fa-brands fa-github"></i> GitHub ↗
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-card-skills-bar">
+                            <span class="pill-chip">Fusion 360</span>
+                            <span class="pill-chip">Ansys Fluent</span>
+                            <span class="pill-chip">3D Printing</span>
+                            <span class="pill-chip">G-Code</span>
+                        </div>
+                    </article>
                 </div>
                 <a href="#earlier-projects" class="pill-btn project-more-link">See earlier projects &darr;</a>
             </div>
         </section>
 
         <!-- PROFESSIONAL EXPERIENCE Section -->
-        <section class="section-bleed" id="experience">
+        <section class="section-bleed section-alt" id="experience">
             <div class="page-container">
                 <div class="mb-10 border-b pb-6">
                     <h2 class="section-title-h2">Professional Experience</h2>
@@ -382,48 +470,13 @@
         </section>
 
         <!-- EARLIER PROJECTS Section -->
-        <section class="section-bleed section-alt" id="earlier-projects" data-nav="projects">
+        <section class="section-bleed" id="earlier-projects" data-nav="projects">
             <div class="page-container">
                 <div class="mb-10 border-b pb-6">
                     <h2 class="section-title-h2">Earlier Projects</h2>
                 </div>
 
-                <div class="project-card-grid project-card-grid--2col" id="earlier-projects-container">
-                    <article class="project-card">
-                        <div class="project-card-img-wrap" id="img-wrap-wind-turbine" onclick="openModalById('wind-turbine')">
-                            <img src="images/projects/wind-turbine.jpg" alt="Portable Wind Turbine" loading="lazy">
-                        </div>
-                        <div class="project-card-body">
-                            <div>
-                                <div class="project-card-header">
-                                    <span class="mono-accent" style="font-size: 10px;">Aerodynamics &amp; CFD</span>
-                                    <h3 class="project-card-title" onclick="openModalById('wind-turbine')">Portable Wind Turbine</h3>
-                                    <span class="project-card-subtitle">UCL Autodesk Mechathon | 4th Place</span>
-                                    <span class="project-card-date">Jan 2025</span>
-                                </div>
-                                <p class="project-card-desc">A small wind turbine designed to be portable and produce as much power as possible, built by a team of 7.</p>
-                                <ul class="project-card-bullets">
-                                    <li>Modelled the blade profiles in Fusion 360 and used Ansys Fluent to simulate maximum RPM and estimate power output.</li>
-                                    <li>3D-printed the blades using modified G-code to automate the process.</li>
-                                </ul>
-                            </div>
-                            <div class="flex justify-between items-center" style="margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line);">
-                                <button type="button" onclick="openModalById('wind-turbine')" style="border: none; background: none; font-family: var(--font-mono); font-size: 11px; color: var(--primary); font-weight: 700; cursor: pointer; padding: 0;">
-                                    View details &rarr;
-                                </button>
-                                <a href="https://github.com/rishitm05/UCL-Autodesk-Mechathon-Portable-Wind-Turbine" target="_blank" rel="noopener noreferrer" class="pill-chip pill-chip--blue" style="font-size: 10.5px; text-decoration: none;">
-                                    <i class="fa-brands fa-github"></i> GitHub ↗
-                                </a>
-                            </div>
-                        </div>
-                        <div class="project-card-skills-bar">
-                            <span class="pill-chip">Fusion 360</span>
-                            <span class="pill-chip">Ansys Fluent</span>
-                            <span class="pill-chip">3D Printing</span>
-                            <span class="pill-chip">G-Code</span>
-                        </div>
-                    </article>
-
+                <div class="project-card-grid" id="earlier-projects-container">
                     <article class="project-card">
                         <div class="project-card-img-wrap" id="img-wrap-cricket-scoreboard" onclick="openModalById('cricket-scoreboard')">
                             <img src="images/projects/cricket-scoreboard.jpg" alt="Electronic Cricket Scoreboard" loading="lazy">
@@ -541,55 +594,6 @@
                             <span class="pill-chip">Sensors</span>
                         </div>
                     </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- EDUCATION Section -->
-        <section class="section-bleed" id="education">
-            <div class="page-container">
-                <div class="mb-10 border-b pb-6">
-                    <h2 class="section-title-h2">Education</h2>
-                </div>
-
-                <div class="education-card">
-                    <div class="education-header-col mb-4">
-                        <h3 class="item-h3" style="font-size: 21px;" id="edu-course">
-                            3rd Year – MEng Mechanical Engineering, Minor in Robotics
-                        </h3>
-                        <p class="body-p font-semibold" style="color: var(--primary); margin-top: 2px;" id="edu-institution">
-                            University College London (UCL)
-                        </p>
-                        <p class="mono-accent" style="font-size: 13px; margin-top: 2px;" id="edu-period">
-                            2024 – 2028 (Expected)
-                        </p>
-                    </div>
-
-                    <div class="flex flex-wrap gap-3 items-center mb-6">
-                        <span class="pill-chip pill-chip--blue" id="edu-grade">
-                            <i class="fa-solid fa-graduation-cap"></i> First Class with Honours (On Track)
-                        </span>
-                        <span class="pill-chip" id="edu-scholarship">
-                            <i class="fa-solid fa-award"></i> 2022 Arkwright Engineering Scholar
-                        </span>
-                    </div>
-
-                    <div class="border-t pt-4">
-                        <span class="mono-label" style="color: var(--ink); font-weight: 700; display: block; margin-bottom: 8px;">
-                            Relevant Modules:
-                        </span>
-                        <div class="module-pills-container" id="modules-list">
-                            <span class="module-pill">Dynamics and Control</span>
-                            <span class="module-pill">Mathematical Modelling and Analysis</span>
-                            <span class="module-pill">Thermodynamics and Fluid Mechanics</span>
-                            <span class="module-pill">Mechanics of Solids</span>
-                            <span class="module-pill">Manufacturing and Design</span>
-                            <span class="module-pill">Engineering Materials</span>
-                            <span class="module-pill">Instrumentation</span>
-                            <span class="module-pill">Design and Professional Skills</span>
-                            <span class="module-pill">Robotics and Machine Learning</span>
-                        </div>
-                    </div>
                 </div>
             </div>
         </section>
@@ -742,7 +746,7 @@
     </div>
 
     <!-- Scripts -->
-    <script src="js/data.js?v=20261231b"></script>
-    <script src="js/app.js?v=20261231b"></script>
+    <script src="js/data.js?v=20261231c"></script>
+    <script src="js/app.js?v=20261231c"></script>
 </body>
 </html>
