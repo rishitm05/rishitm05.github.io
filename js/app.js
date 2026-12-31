@@ -48,6 +48,10 @@
       if (project.githubUrl) ghLink.href = project.githubUrl;
     }
 
+    $('#modal-project-reports').innerHTML = (project.reports || [])
+      .map(r => `<a href="${r.url}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-lines"></i> ${r.title} <span>PDF, ${r.pages}</span></a>`)
+      .join('');
+
     $('#modal-project-media').innerHTML = (project.media || [])
       .map(m => `<figure>${m.video
         ? `<video src="${m.video}" poster="${m.poster}" controls muted playsinline preload="none"></video>`

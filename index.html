@@ -30,7 +30,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Clean White & Light Blue Stylesheet -->
-    <link rel="stylesheet" href="css/style.css?v=20261230b">
+    <link rel="stylesheet" href="css/style.css?v=20261231">
 </head>
 <body>
 
@@ -345,9 +345,14 @@
                                 <button type="button" onclick="openModalById('quadcopter')" style="border: none; background: none; font-family: var(--font-mono); font-size: 11px; color: var(--primary); font-weight: 700; cursor: pointer; padding: 0;">
                                     View details &rarr;
                                 </button>
+                                <span style="display: inline-flex; gap: 6px;">
+                                <a href="reports/quadcopter-propeller-aerodynamics.pdf" target="_blank" rel="noopener noreferrer" class="pill-chip pill-chip--blue" style="font-size: 10.5px; text-decoration: none;">
+                                    <i class="fa-solid fa-file-lines"></i> Report
+                                </a>
                                 <a href="https://github.com/rishitm05/PID-Tuned-Quadcopter" target="_blank" rel="noopener noreferrer" class="pill-chip pill-chip--blue" style="font-size: 10.5px; text-decoration: none;">
                                     <i class="fa-brands fa-github"></i> GitHub ↗
                                 </a>
+                                </span>
                             </div>
                         </div>
                         <div class="project-card-skills-bar">
@@ -379,9 +384,14 @@
                                 <button type="button" onclick="openModalById('imeche-ev')" style="border: none; background: none; font-family: var(--font-mono); font-size: 11px; color: var(--primary); font-weight: 700; cursor: pointer; padding: 0;">
                                     View details &rarr;
                                 </button>
+                                <span style="display: inline-flex; gap: 6px;">
+                                <a href="reports/ev-charging-design-portfolio.pdf" target="_blank" rel="noopener noreferrer" class="pill-chip pill-chip--blue" style="font-size: 10.5px; text-decoration: none;">
+                                    <i class="fa-solid fa-file-lines"></i> Report
+                                </a>
                                 <a href="https://github.com/rishitm05/IMechE-Design-Challenge-Automated-EV-Charging-Device" target="_blank" rel="noopener noreferrer" class="pill-chip pill-chip--blue" style="font-size: 10.5px; text-decoration: none;">
                                     <i class="fa-brands fa-github"></i> GitHub ↗
                                 </a>
+                                </span>
                             </div>
                         </div>
                         <div class="project-card-skills-bar">
@@ -446,9 +456,14 @@
                                 <button type="button" onclick="openModalById('cricket-scoreboard')" style="border: none; background: none; font-family: var(--font-mono); font-size: 11px; color: var(--primary); font-weight: 700; cursor: pointer; padding: 0;">
                                     View details &rarr;
                                 </button>
+                                <span style="display: inline-flex; gap: 6px;">
+                                <a href="reports/cricket-scoreboard-report.pdf" target="_blank" rel="noopener noreferrer" class="pill-chip pill-chip--blue" style="font-size: 10.5px; text-decoration: none;">
+                                    <i class="fa-solid fa-file-lines"></i> Report
+                                </a>
                                 <a href="https://github.com/rishitm05/Electronic-Scoreboard" target="_blank" rel="noopener noreferrer" class="pill-chip pill-chip--blue" style="font-size: 10.5px; text-decoration: none;">
                                     <i class="fa-brands fa-github"></i> GitHub ↗
                                 </a>
+                                </span>
                             </div>
                         </div>
                         <div class="project-card-skills-bar">
@@ -479,9 +494,14 @@
                                 <button type="button" onclick="openModalById('lap-counter')" style="border: none; background: none; font-family: var(--font-mono); font-size: 11px; color: var(--primary); font-weight: 700; cursor: pointer; padding: 0;">
                                     View details &rarr;
                                 </button>
+                                <span style="display: inline-flex; gap: 6px;">
+                                <a href="reports/lap-counter-report.pdf" target="_blank" rel="noopener noreferrer" class="pill-chip pill-chip--blue" style="font-size: 10.5px; text-decoration: none;">
+                                    <i class="fa-solid fa-file-lines"></i> Report
+                                </a>
                                 <a href="https://github.com/rishitm05/RC-Car-Lap-Counter" target="_blank" rel="noopener noreferrer" class="pill-chip pill-chip--blue" style="font-size: 10.5px; text-decoration: none;">
                                     <i class="fa-brands fa-github"></i> GitHub ↗
                                 </a>
+                                </span>
                             </div>
                         </div>
                         <div class="project-card-skills-bar">
@@ -513,9 +533,14 @@
                                 <button type="button" onclick="openModalById('plant-watering')" style="border: none; background: none; font-family: var(--font-mono); font-size: 11px; color: var(--primary); font-weight: 700; cursor: pointer; padding: 0;">
                                     View details &rarr;
                                 </button>
+                                <span style="display: inline-flex; gap: 6px;">
+                                <a href="reports/plant-watering-report.pdf" target="_blank" rel="noopener noreferrer" class="pill-chip pill-chip--blue" style="font-size: 10.5px; text-decoration: none;">
+                                    <i class="fa-solid fa-file-lines"></i> Report
+                                </a>
                                 <a href="https://github.com/rishitm05/Automatic-Plant-Watering-System" target="_blank" rel="noopener noreferrer" class="pill-chip pill-chip--blue" style="font-size: 10.5px; text-decoration: none;">
                                     <i class="fa-brands fa-github"></i> GitHub ↗
                                 </a>
+                                </span>
                             </div>
                         </div>
                         <div class="project-card-skills-bar">
@@ -657,6 +682,8 @@
                 <div class="flex flex-wrap gap-2" id="modal-project-skills"></div>
             </div>
 
+            <div class="modal-reports mb-6" id="modal-project-reports"></div>
+
             <div class="modal-media mb-6" id="modal-project-media"></div>
 
             <div class="flex gap-4 pt-6 border-t flex-wrap" id="modal-project-links">
@@ -674,7 +701,7 @@
     </div>
 
     <!-- Scripts -->
-    <script src="js/data.js?v=20261230b"></script>
-    <script src="js/app.js?v=20261230b"></script>
+    <script src="js/data.js?v=20261231"></script>
+    <script src="js/app.js?v=20261231"></script>
 </body>
 </html>

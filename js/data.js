@@ -135,6 +135,7 @@ window.DATA = {
       ],
       "image": "images/projects/quadcopter.jpg",
       "githubUrl": "https://github.com/rishitm05/PID-Tuned-Quadcopter",
+      "reports": [{"url": "reports/quadcopter-propeller-aerodynamics.pdf", "title": "Propeller aerodynamics report", "pages": "3 pages"}],
       "media": [
         {
           "video": "media/quadcopter-flight.mp4",
@@ -181,6 +182,7 @@ window.DATA = {
       ],
       "image": "images/projects/imeche-ev.jpg",
       "githubUrl": "https://github.com/rishitm05/IMechE-Design-Challenge-Automated-EV-Charging-Device",
+      "reports": [{"url": "reports/ev-charging-design-portfolio.pdf", "title": "Team design portfolio", "pages": "20 pages"}, {"url": "reports/ev-charging-poster.pdf", "title": "Team poster", "pages": "1 page"}, {"url": "reports/ev-charging-drawings.pdf", "title": "Engineering drawings", "pages": "5 pages"}],
       "media": [
         {
           "src": "images/projects/imeche-ev-build.jpg",
@@ -258,6 +260,7 @@ window.DATA = {
       ],
       "image": "images/projects/cricket-scoreboard.jpg",
       "githubUrl": "https://github.com/rishitm05/Electronic-Scoreboard",
+      "reports": [{"url": "reports/cricket-scoreboard-report.pdf", "title": "Full project report", "pages": "48 pages"}],
       "media": [
         {
           "src": "images/projects/cricket-scoreboard-pcb.jpg",
@@ -289,6 +292,7 @@ window.DATA = {
       ],
       "image": "images/projects/lap-counter.jpg",
       "githubUrl": "https://github.com/rishitm05/RC-Car-Lap-Counter",
+      "reports": [{"url": "reports/lap-counter-report.pdf", "title": "Full project report", "pages": "18 pages"}],
       "media": [
         {
           "src": "images/projects/lap-counter-circuit.jpg",
@@ -321,6 +325,7 @@ window.DATA = {
       ],
       "image": "images/projects/plant-watering.jpg",
       "githubUrl": "https://github.com/rishitm05/Automatic-Plant-Watering-System",
+      "reports": [{"url": "reports/plant-watering-report.pdf", "title": "Full project report", "pages": "21 pages"}],
       "media": [
         {
           "src": "images/projects/plant-watering-annotated.jpg",
