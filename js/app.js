@@ -30,6 +30,7 @@
       subtitleEl.style.display = 'none';
     }
 
+    $('#modal-project-dates').textContent = project.dates || '';
     $('#modal-project-desc').textContent = project.shortDesc;
 
     const bulletsList = $('#modal-project-bullets');
@@ -115,7 +116,7 @@
     const observer = new IntersectionObserver(entries => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
-          const id = entry.target.id;
+          const id = entry.target.dataset.nav || entry.target.id;
           navLinks.forEach(link => {
             const href = link.getAttribute('href');
             if (href === `#${id}`) {

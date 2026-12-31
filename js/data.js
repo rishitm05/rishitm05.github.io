@@ -88,6 +88,7 @@ window.DATA = {
   projects: [
     {
       "id": "slat-bracket",
+      "dates": "2026 – Present",
       "title": "Slat-Bracket Flow Separation CFD Study",
       "subtitle": "University Project | In Progress",
       "category": "Aerodynamics & CFD",
@@ -112,6 +113,7 @@ window.DATA = {
     },
     {
       "id": "quadcopter",
+      "dates": "Jun 2025 – Present",
       "title": "PID-Tuned Quadcopter",
       "subtitle": null,
       "category": "Robotics & Controls",
@@ -162,6 +164,7 @@ window.DATA = {
     },
     {
       "id": "imeche-ev",
+      "dates": "Jan 2025 – Mar 2025",
       "title": "Automated EV Charging Device",
       "subtitle": "IMechE Design Challenge",
       "category": "Mechanical & CAD",
@@ -205,6 +208,7 @@ window.DATA = {
     },
     {
       "id": "wind-turbine",
+      "dates": "Jan 2025",
       "title": "Portable Wind Turbine",
       "subtitle": "UCL Autodesk Mechathon | 4th Place",
       "category": "Aerodynamics & CFD",
@@ -242,6 +246,7 @@ window.DATA = {
     },
     {
       "id": "cricket-scoreboard",
+      "dates": "Nov 2023 – May 2024",
       "title": "Electronic Cricket Scoreboard",
       "subtitle": null,
       "category": "Electronics & PCB Design",
@@ -274,6 +279,7 @@ window.DATA = {
     },
     {
       "id": "lap-counter",
+      "dates": "Jul 2023 – Nov 2023",
       "title": "Lap Counter for Scalextric Racetrack",
       "subtitle": null,
       "category": "Embedded Systems & Assembly",
@@ -306,6 +312,7 @@ window.DATA = {
     },
     {
       "id": "plant-watering",
+      "dates": "Sep 2021 – Apr 2022",
       "title": "Automated Plant Watering System",
       "subtitle": "Arkwright Engineering Scholarship 2022",
       "category": "Mechatronics & Embedded Systems",
