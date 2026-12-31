@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automated EV Charging Device | Rishit Madireddy</title>
+    <meta name="description" content="A small vehicle that drives to a wall, holds contact with a simulated charging port and returns to where it started, with no programmable parts.">
+    <meta name="author" content="Rishit Madireddy">
+    <link rel="canonical" href="https://rishitm05.github.io/projects/imeche-ev.html">
+    <meta property="og:title" content="Automated EV Charging Device | Rishit Madireddy">
+    <meta property="og:description" content="A small vehicle that drives to a wall, holds contact with a simulated charging port and returns to where it started, with no programmable parts.">
+    <meta property="og:image" content="https://rishitm05.github.io/images/projects/imeche-ev.jpg">
+    <meta property="og:image:width" content="575">
+    <meta property="og:image:height" content="400">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://rishitm05.github.io/projects/imeche-ev.html">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Clean SVG Data URI Favicon to remove default browser airplane/globe icon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230284c7'/%3E%3Ctext x='16' y='21' fill='%23ffffff' font-family='sans-serif' font-size='14' font-weight='800' text-anchor='middle'%3ERM%3C/text%3E%3C/svg%3E">
+
+    <!-- Modern Sans & Technical Monospace Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Clean White & Light Blue Stylesheet -->
+    <link rel="stylesheet" href="../css/style.css?v=20261231d">
+</head>
+<body>
+    <header class="top-nav-bar">
+        <div class="page-container" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;">
+            <a href="../" class="nav-brand">
+                <span>RISHIT MADIREDDY</span>
+                <span class="nav-brand-tag">PORTFOLIO</span>
+            </a>
+            <nav class="nav-links">
+                <a href="../#about" class="jump-pill">About</a>
+                <a href="../#education" class="jump-pill">Education</a>
+                <a href="../#projects" class="jump-pill">Projects</a>
+                <a href="../#experience" class="jump-pill">Experience</a>
+                <a href="../#skills" class="jump-pill">Skills</a>
+                <a href="../#contact" class="jump-pill">Contact</a>
+                <a href="../Rishit_Madireddy_CV.pdf?v=20261230" target="_blank" class="btn-cv-nav">
+                    <i class="fa-solid fa-file-arrow-down"></i> View CV (PDF)
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pp">
+        <div class="section-bleed section-alt pp-head">
+            <div class="page-container">
+                <a href="../#projects" class="pp-back">&larr; All projects</a>
+                <div class="mono-accent">Mechanical &amp; CAD</div>
+                <h1 class="pp-title">Automated EV Charging Device</h1>
+                <div class="pp-meta">IMechE Design Challenge | Team of 5 | Jan 2025 – Mar 2025</div>
+                <p class="lead-p pp-lead">A small vehicle that drives to a wall, holds contact with a simulated charging port and returns to where it started, with no programmable parts.</p>
+                <div class="pp-links">
+                    <a href="../reports/ev-charging-drawings.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary"><i class="fa-solid fa-file-lines"></i> Engineering drawings (PDF, 5 pages)</a>
+                    <a href="../reports/ev-charging-design-portfolio.pdf" target="_blank" rel="noopener noreferrer" class="pill-btn"><i class="fa-solid fa-file-lines"></i> Team design portfolio (PDF, 20 pages)</a>
+                    <a href="../reports/ev-charging-poster.pdf" target="_blank" rel="noopener noreferrer" class="pill-btn"><i class="fa-solid fa-file-lines"></i> Team poster (PDF, 1 page)</a>
+                    <a href="https://github.com/rishitm05/IMechE-Design-Challenge-Automated-EV-Charging-Device" target="_blank" rel="noopener noreferrer" class="pill-btn"><i class="fa-brands fa-github"></i> GitHub ↗</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-bleed" style="padding-top: 40px;">
+            <div class="page-container">
+                <figure class="pp-hero"><img src="../images/projects/imeche-ev.jpg" width="575" height="400" style="height: auto;" alt="CAD model of the final design"><figcaption>CAD model of the final design</figcaption></figure>
+                <dl class="project-stats">
+                    <div><dt>&gt; 6</dt><dd>FEA safety factor</dd></div>
+                    <div><dt>12 s</dt><dd>timed wall contact</dd></div>
+                    <div><dt>1.12 kg</dt><dd>total weight</dd></div>
+                </dl>
+                <div class="pp-body">
+                    <section>
+                        <h2>The problem</h2>
+                        <p>The device had to do the whole run by itself in under 3 minutes, fit inside a 400 mm cube and cost less than £50. Microcontrollers weren't allowed, so everything had to be controlled by mechanisms and simple circuits.</p>
+                    </section>
+
+                    <section>
+                        <h2>What I did</h2>
+                        <ul>
+                            <li>Co-led the team of 5 through design, build, testing and a design review.</li>
+                            <li>Modelled the chassis and powertrain in Fusion 360 and produced the engineering drawings.</li>
+                            <li>Checked the chassis using FEA.</li>
+                            <li>Worked on a numerical model of how the spring compresses under load.</li>
+                            <li>Explained our choice of frame material, and the design of the spring and lead-screw mechanism, at the design review.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>How it works</h2>
+                        <p>As the wheels turn, they move a nut along a lead screw, so the device measures how far it has travelled. We chose this over a rack and pinion, because the rack would have moved past the edge of the base and broken the size rules.</p>
+                        <p>At the wall, a slow motor turns for 12 seconds and then presses a limit switch, which reverses the drive. When the nut gets back to its starting position, it presses another switch and the device stops.</p>
+                    </section>
+
+                    <section>
+                        <h2>Results</h2>
+                        <p>The FEA gave a minimum safety factor above 6, well over what we needed, so we could cut material out of the base to save weight. The final device weighed 1.12 kg.</p>
+                    </section>
+                </div>
+                <div class="pp-gallery">
+                    <figure><a href="../images/projects/imeche-ev-build.jpg" target="_blank" rel="noopener"><img src="../images/projects/imeche-ev-build.jpg" alt="Prototype during assembly" loading="lazy"></a><figcaption>Prototype during assembly</figcaption></figure>
+                    <figure><video src="../media/imeche-ev-axle-test.mp4" poster="../images/projects/imeche-ev-axle-test-poster.jpg" controls muted playsinline preload="none"></video><figcaption>Lead-screw and axle test</figcaption></figure>
+                    <figure><a href="../images/projects/imeche-ev-wheels.jpg" target="_blank" rel="noopener"><img src="../images/projects/imeche-ev-wheels.jpg" alt="Wheel and axle mounts" loading="lazy"></a><figcaption>Wheel and axle mounts</figcaption></figure>
+                    <figure><a href="../images/projects/imeche-ev-circuit.jpg" target="_blank" rel="noopener"><img src="../images/projects/imeche-ev-circuit.jpg" alt="Control circuit" loading="lazy"></a><figcaption>Control circuit</figcaption></figure>
+                </div>
+                <div class="pp-next">
+                    <a href="../#projects" class="pill-btn">&larr; All projects</a>
+                    <a href="wind-turbine.html" class="pill-btn">Next: Portable Wind Turbine &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="page-container">
+            <div class="mono-label" style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
+                <span>&copy; <span id="footer-year">2026</span> RISHIT MADIREDDY</span>
+                <a href="../Rishit_Madireddy_CV.pdf?v=20261230" target="_blank" style="color: var(--primary);">View CV (PDF) ↗</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

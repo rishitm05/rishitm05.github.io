@@ -108,6 +108,32 @@
     });
   }
 
+  /* ── Card video: plays while on screen, with a pause button ──── */
+  function initCardVideo() {
+    const video = $('.card-video');
+    const btn = $('.card-video-btn');
+    if (!video || !btn) return;
+    let stopped = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const show = playing => {
+      btn.setAttribute('aria-label', playing ? 'Pause video' : 'Play video');
+      btn.innerHTML = `<i class="fa-solid fa-${playing ? 'pause' : 'play'}"></i>`;
+    };
+    video.addEventListener('play', () => show(true));
+    video.addEventListener('pause', () => show(false));
+    show(false);
+
+    btn.addEventListener('click', e => {
+      e.stopPropagation();
+      stopped = !video.paused;
+      if (stopped) video.pause(); else video.play().catch(() => {});
+    });
+    new IntersectionObserver(entries => entries.forEach(entry => {
+      if (entry.isIntersecting && !stopped) video.play().catch(() => {});
+      else video.pause();
+    }), { threshold: 0.3 }).observe(video);
+  }
+
   /* ── 3. Active Nav Observer ─────────────────────────────────── */
   function initNavObserver() {
     const sections = $$('section[id]');
@@ -166,6 +192,7 @@
   document.addEventListener('DOMContentLoaded', () => {
     initModal();
     initNavObserver();
+    initCardVideo();
     initCopyEmail();
 
     const yearEl = $('#footer-year');

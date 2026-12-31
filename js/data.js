@@ -87,164 +87,6 @@ window.DATA = {
   /* ── Projects (No Dates, Direct GitHub Links) ─────────────── */
   projects: [
     {
-      "id": "slat-bracket",
-      "dates": "Oct 2026 – Present",
-      "title": "Slat-Bracket Flow Separation CFD Study",
-      "subtitle": "University Project | In Progress",
-      "category": "Aerodynamics & CFD",
-      "shortDesc": "How the brackets that hold a wing's slats affect flow separation and stall, using the CRM-HLS high-lift wing from the 6th AIAA High Lift Prediction Workshop (HLPW-6).",
-      "bullets": [
-        "Ran a 25.4M-cell RANS baseline in Ansys Fluent (k-ω SST) on UCL's department cluster to prove the workflow, post-processing in Tecplot.",
-        "Investigating how slat-bracket geometry drives upper-surface separation, stall behaviour and maximum lift.",
-        "Next: running the baseline at a higher angle of attack to compare lift and drag with HLPW-6 workshop data.",
-        "Planned: PyFluent parametric sweeps to compare bracket geometries using skin-friction and pressure data."
-      ],
-      "skills": [
-        "Ansys Fluent",
-        "CFD",
-        "Tecplot",
-        "HPC",
-        "Linux",
-        "PyFluent (planned)"
-      ],
-      "image": "images/projects/slat-bracket.svg",
-      "githubUrl": null,
-      "media": []
-    },
-    {
-      "id": "quadcopter",
-      "dates": "Jun 2025 – Present",
-      "title": "PID-Tuned Quadcopter",
-      "subtitle": null,
-      "category": "Robotics & Controls",
-      "shortDesc": "A 5-inch quadcopter I designed, built, tuned and flew, along with CFD and testing of different propellers.",
-      "bullets": [
-        "Designed and assembled a 5-inch quadcopter using CNC-machined CFRP plates and 1750KV motors to achieve a thrust-to-weight ratio of 8:1.",
-        "Reduced oscillations by 40% by modelling PID control loops in Simulink and tuning in Betaflight.",
-        "Tested the propulsion system across four motors through bench and flight trials, with a flight time of around 10 minutes.",
-        "Set up failsafes including GPS auto-land, a kill switch and battery voltage monitoring.",
-        "Compared tri-blade and toroidal propellers in Ansys Fluent at varying pitch angles to reduce form drag and tip vortices.",
-        "3D-printed the toroidal propellers in PLA for flight testing. They fractured at the hub at higher speeds, so the next step is a tougher material such as PETG with higher infill."
-      ],
-      "skills": [
-        "Simulink",
-        "Betaflight",
-        "Ansys Fluent",
-        "Fusion 360",
-        "CNC CFRP",
-        "PID Tuning",
-        "3D Printing"
-      ],
-      "image": "images/projects/quadcopter.jpg",
-      "githubUrl": "https://github.com/rishitm05/PID-Tuned-Quadcopter",
-      "reports": [{"url": "reports/quadcopter-propeller-aerodynamics.pdf", "title": "Propeller aerodynamics report", "pages": "3 pages"}],
-      "media": [
-        {
-          "video": "media/quadcopter-flight.mp4",
-          "poster": "images/projects/quadcopter-flight-poster.jpg",
-          "caption": "Early flight test"
-        },
-        {
-          "src": "images/projects/quadcopter-electronics.jpg",
-          "caption": "55A speed controller fitted in the carbon-fibre frame"
-        },
-        {
-          "src": "images/projects/quadcopter-cfd.jpg",
-          "caption": "Tri-blade propeller velocity contours (Ansys Fluent)"
-        },
-        {
-          "src": "images/projects/toroidal-cfd.jpg",
-          "caption": "Toroidal propeller pressure (left) and velocity (right) contours"
-        },
-        {
-          "src": "images/projects/toroidal-failure.jpg",
-          "caption": "Printed toroidal propellers, showing the hub fractures"
-        }
-      ]
-    },
-    {
-      "id": "imeche-ev",
-      "dates": "Jan 2025 – Mar 2025",
-      "title": "Automated EV Charging Device",
-      "subtitle": "IMechE Design Challenge",
-      "category": "Mechanical & CAD",
-      "shortDesc": "A device that drives forward, detects a wall and returns to its start point, using only mechanisms and analogue electronics.",
-      "bullets": [
-        "Co-led a team of 5 through design, build, testing and a design review.",
-        "Modelled the chassis and powertrain in Fusion 360, producing engineering drawings and evaluating the design using FEA (safety factor > 6).",
-        "Developed a numerical model in Python to measure spring compression under load, giving an ideal spring constant of 560 N/m.",
-        "Explained the choice of frame material and the design of the spring and lead-screw mechanism at the design review."
-      ],
-      "skills": [
-        "Fusion 360",
-        "FEA",
-        "Python",
-        "Prototyping",
-        "Mechanism Design",
-        "Analogue Circuitry"
-      ],
-      "image": "images/projects/imeche-ev.jpg",
-      "githubUrl": "https://github.com/rishitm05/IMechE-Design-Challenge-Automated-EV-Charging-Device",
-      "reports": [{"url": "reports/ev-charging-design-portfolio.pdf", "title": "Team design portfolio", "pages": "20 pages"}, {"url": "reports/ev-charging-poster.pdf", "title": "Team poster", "pages": "1 page"}, {"url": "reports/ev-charging-drawings.pdf", "title": "Engineering drawings", "pages": "5 pages"}],
-      "media": [
-        {
-          "src": "images/projects/imeche-ev-build.jpg",
-          "caption": "Prototype during assembly"
-        },
-        {
-          "video": "media/imeche-ev-axle-test.mp4",
-          "poster": "images/projects/imeche-ev-axle-test-poster.jpg",
-          "caption": "Lead-screw and axle test"
-        },
-        {
-          "src": "images/projects/imeche-ev-wheels.jpg",
-          "caption": "Wheel and axle mounts"
-        },
-        {
-          "src": "images/projects/imeche-ev-circuit.jpg",
-          "caption": "Control circuit"
-        }
-      ]
-    },
-    {
-      "id": "wind-turbine",
-      "dates": "Jan 2025",
-      "title": "Portable Wind Turbine",
-      "subtitle": "UCL Autodesk Mechathon | 4th Place",
-      "category": "Aerodynamics & CFD",
-      "shortDesc": "A small wind turbine designed to be portable and produce as much power as possible, built by a team of 7.",
-      "bullets": [
-        "Modelled the blade profiles in Fusion 360 and used Ansys Fluent to simulate maximum RPM and estimate power output.",
-        "3D-printed the blades using modified G-code to automate the process.",
-        "Laser-cut an acrylic-plywood base."
-      ],
-      "skills": [
-        "Fusion 360",
-        "Ansys Fluent",
-        "3D Printing",
-        "G-Code",
-        "Laser Cutting",
-        "Aerodynamics"
-      ],
-      "image": "images/projects/wind-turbine.jpg",
-      "githubUrl": "https://github.com/rishitm05/UCL-Autodesk-Mechathon-Portable-Wind-Turbine",
-      "media": [
-        {
-          "video": "media/wind-turbine-test.mp4",
-          "poster": "images/projects/wind-turbine-test-poster.jpg",
-          "caption": "Blades spinning during a test"
-        },
-        {
-          "src": "images/projects/wind-turbine-side.jpg",
-          "caption": "Side view with the gearbox and generator"
-        },
-        {
-          "src": "images/projects/wind-turbine-cad.jpg",
-          "caption": "CAD model"
-        }
-      ]
-    },
-    {
       "id": "cricket-scoreboard",
       "dates": "Nov 2023 – May 2024",
       "title": "Electronic Cricket Scoreboard",
@@ -265,7 +107,13 @@ window.DATA = {
       ],
       "image": "images/projects/cricket-scoreboard.jpg",
       "githubUrl": "https://github.com/rishitm05/Electronic-Scoreboard",
-      "reports": [{"url": "reports/cricket-scoreboard-report.pdf", "title": "Full project report", "pages": "48 pages"}],
+      "reports": [
+        {
+          "url": "reports/cricket-scoreboard-report.pdf",
+          "title": "Full project report",
+          "pages": "48 pages"
+        }
+      ],
       "media": [
         {
           "src": "images/projects/cricket-scoreboard-pcb.jpg",
@@ -298,7 +146,13 @@ window.DATA = {
       ],
       "image": "images/projects/lap-counter.jpg",
       "githubUrl": "https://github.com/rishitm05/RC-Car-Lap-Counter",
-      "reports": [{"url": "reports/lap-counter-report.pdf", "title": "Full project report", "pages": "18 pages"}],
+      "reports": [
+        {
+          "url": "reports/lap-counter-report.pdf",
+          "title": "Full project report",
+          "pages": "18 pages"
+        }
+      ],
       "media": [
         {
           "src": "images/projects/lap-counter-circuit.jpg",
@@ -332,7 +186,13 @@ window.DATA = {
       ],
       "image": "images/projects/plant-watering.jpg",
       "githubUrl": "https://github.com/rishitm05/Automatic-Plant-Watering-System",
-      "reports": [{"url": "reports/plant-watering-report.pdf", "title": "Full project report", "pages": "21 pages"}],
+      "reports": [
+        {
+          "url": "reports/plant-watering-report.pdf",
+          "title": "Full project report",
+          "pages": "21 pages"
+        }
+      ],
       "media": [
         {
           "src": "images/projects/plant-watering-annotated.jpg",

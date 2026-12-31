@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slat-Bracket Flow Separation CFD Study | Rishit Madireddy</title>
+    <meta name="description" content="Slats help a wing keep lifting at high angles of attack, but the brackets that hold them disturb the flow. I&#x27;m studying how the shape of those brackets affects separation, stall and maximum lift.">
+    <meta name="author" content="Rishit Madireddy">
+    <link rel="canonical" href="https://rishitm05.github.io/projects/slat-bracket.html">
+    <meta property="og:title" content="Slat-Bracket Flow Separation CFD Study | Rishit Madireddy">
+    <meta property="og:description" content="Slats help a wing keep lifting at high angles of attack, but the brackets that hold them disturb the flow. I&#x27;m studying how the shape of those brackets affects separation, stall and maximum lift.">
+    <meta property="og:image" content="https://rishitm05.github.io/images/projects/slat-bracket-cf.jpg">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="1200">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://rishitm05.github.io/projects/slat-bracket.html">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Clean SVG Data URI Favicon to remove default browser airplane/globe icon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230284c7'/%3E%3Ctext x='16' y='21' fill='%23ffffff' font-family='sans-serif' font-size='14' font-weight='800' text-anchor='middle'%3ERM%3C/text%3E%3C/svg%3E">
+
+    <!-- Modern Sans & Technical Monospace Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Clean White & Light Blue Stylesheet -->
+    <link rel="stylesheet" href="../css/style.css?v=20261231d">
+</head>
+<body>
+    <header class="top-nav-bar">
+        <div class="page-container" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;">
+            <a href="../" class="nav-brand">
+                <span>RISHIT MADIREDDY</span>
+                <span class="nav-brand-tag">PORTFOLIO</span>
+            </a>
+            <nav class="nav-links">
+                <a href="../#about" class="jump-pill">About</a>
+                <a href="../#education" class="jump-pill">Education</a>
+                <a href="../#projects" class="jump-pill">Projects</a>
+                <a href="../#experience" class="jump-pill">Experience</a>
+                <a href="../#skills" class="jump-pill">Skills</a>
+                <a href="../#contact" class="jump-pill">Contact</a>
+                <a href="../Rishit_Madireddy_CV.pdf?v=20261230" target="_blank" class="btn-cv-nav">
+                    <i class="fa-solid fa-file-arrow-down"></i> View CV (PDF)
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pp">
+        <div class="section-bleed section-alt pp-head">
+            <div class="page-container">
+                <a href="../#projects" class="pp-back">&larr; All projects</a>
+                <div class="mono-accent">Aerodynamics &amp; CFD</div>
+                <h1 class="pp-title">Slat-Bracket Flow Separation CFD Study</h1>
+                <div class="pp-meta">UCL University Project | Oct 2026 – Present | In progress</div>
+                <p class="lead-p pp-lead">Slats help a wing keep lifting at high angles of attack, but the brackets that hold them disturb the flow. I'm studying how the shape of those brackets affects separation, stall and maximum lift.</p>
+            </div>
+        </div>
+
+        <div class="section-bleed" style="padding-top: 40px;">
+            <div class="page-container">
+                <figure class="pp-hero"><img src="../images/projects/slat-bracket-cf.jpg" width="1600" height="1200" style="height: auto;" alt="Skin friction coefficient on the upper surface at 15° angle of attack (Ansys Fluent). Blue areas have low skin friction, which is where the flow is closest to separating."><figcaption>Skin friction coefficient on the upper surface at 15° angle of attack (Ansys Fluent). Blue areas have low skin friction, which is where the flow is closest to separating.</figcaption></figure>
+                <dl class="project-stats">
+                    <div><dt>25.4M</dt><dd>cells in the baseline mesh</dd></div>
+                    <div><dt>15°</dt><dd>baseline angle of attack</dd></div>
+                    <div><dt>HLPW-6</dt><dd>workshop wing (CRM-HLS)</dd></div>
+                </dl>
+                <div class="pp-body">
+                    <section>
+                        <h2>The problem</h2>
+                        <p>At take-off and landing, a wing needs as much lift as possible without stalling. Each slat bracket leaves a wake that runs back over the wing, and this can start separation early.</p>
+                        <p>I'm using the CRM-HLS wing from the 6th AIAA High Lift Prediction Workshop (HLPW-6), so I can compare my results with published workshop data.</p>
+                    </section>
+
+                    <section>
+                        <h2>What I did</h2>
+                        <ul>
+                            <li>Set up a baseline RANS case in Ansys Fluent using the k-ω SST turbulence model, at Mach 0.2 and a Reynolds number of 3.55 million.</li>
+                            <li>Used the 25.4 million cell mesh supplied by the workshop, at a 15° angle of attack.</li>
+                            <li>Ran it on UCL's department cluster and post-processed the results in Tecplot.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>Results so far</h2>
+                        <p>The contours show a streak of low skin friction behind each slat bracket, which grows towards the trailing edge.</p>
+                        <p>Drag had levelled off and lift was close to level after about 2,700 iterations. This run was mainly to prove that the workflow works, so it isn't a final result.</p>
+                    </section>
+
+                    <section>
+                        <h2>Next steps</h2>
+                        <ul>
+                            <li>Run the baseline at around 21°, where separation becomes much clearer, and compare lift and drag with the workshop data.</li>
+                            <li>Change the bracket geometry and compare each design using skin friction and pressure.</li>
+                            <li>Script the runs with PyFluent so that each one is repeatable.</li>
+                        </ul>
+                    </section>
+                </div>
+                <div class="pp-gallery">
+                    <figure><a href="../images/projects/slat-bracket-drag.jpg" target="_blank" rel="noopener"><img src="../images/projects/slat-bracket-drag.jpg" alt="Drag coefficient monitor for the baseline run" loading="lazy"></a><figcaption>Drag coefficient monitor for the baseline run</figcaption></figure>
+                    <figure><a href="../images/projects/slat-bracket-lift.jpg" target="_blank" rel="noopener"><img src="../images/projects/slat-bracket-lift.jpg" alt="Lift coefficient monitor for the baseline run" loading="lazy"></a><figcaption>Lift coefficient monitor for the baseline run</figcaption></figure>
+                    <figure><a href="../images/projects/slat-bracket.svg" target="_blank" rel="noopener"><img src="../images/projects/slat-bracket.svg" alt="Simplified sketch of the slat, bracket and main wing (not a CFD result)" loading="lazy"></a><figcaption>Simplified sketch of the slat, bracket and main wing (not a CFD result)</figcaption></figure>
+                </div>
+                <div class="pp-next">
+                    <a href="../#projects" class="pill-btn">&larr; All projects</a>
+                    <a href="quadcopter.html" class="pill-btn">Next: PID-Tuned Quadcopter &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="page-container">
+            <div class="mono-label" style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
+                <span>&copy; <span id="footer-year">2026</span> RISHIT MADIREDDY</span>
+                <a href="../Rishit_Madireddy_CV.pdf?v=20261230" target="_blank" style="color: var(--primary);">View CV (PDF) ↗</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
