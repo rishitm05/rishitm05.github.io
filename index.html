@@ -30,7 +30,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Clean White & Light Blue Stylesheet -->
-    <link rel="stylesheet" href="css/style.css?v=20261231d">
+    <link rel="stylesheet" href="css/style.css?v=20261231e">
 </head>
 <body>
 
@@ -44,8 +44,8 @@
             <nav class="nav-links">
                 <a href="#about" class="jump-pill">About</a>
                 <a href="#education" class="jump-pill">Education</a>
-                <a href="#projects" class="jump-pill">Projects</a>
                 <a href="#experience" class="jump-pill">Experience</a>
+                <a href="#projects" class="jump-pill">Projects</a>
                 <a href="#skills" class="jump-pill">Skills</a>
                 <a href="#contact" class="jump-pill">Contact</a>
                 <a href="Rishit_Madireddy_CV.pdf?v=20261230" target="_blank" class="btn-cv-nav">
@@ -172,8 +172,87 @@
             </div>
         </section>
 
+        <!-- PROFESSIONAL EXPERIENCE Section -->
+        <section class="section-bleed" id="experience">
+            <div class="page-container">
+                <div class="mb-10 border-b pb-6">
+                    <h2 class="section-title-h2">Professional Experience</h2>
+                </div>
+
+                <div class="exp-grid" id="experience-container">
+                    <!-- Aerodynamics Engineering Intern at Boeing -->
+                    <div class="exp-card">
+                        <div>
+                            <div class="exp-card-header">
+                                <div>
+                                    <h4 class="item-h3">Aerodynamics Engineering Intern</h4>
+                                    <p class="exp-card-company">Boeing Commercial Airplanes</p>
+                                </div>
+                                <div class="exp-card-meta">
+                                    <span class="mono-accent">June 2026 – September 2026</span>
+                                    <span class="mono-label" style="font-size: 12px;">Farnborough, UK</span>
+                                </div>
+                            </div>
+                            <ul class="exp-bullets">
+                                <li class="exp-bullet">Contributed to a Python package for SPOD/DMD modal analysis, used to post-process URANS simulations of the NASA Common Research Model (CRM).</li>
+                                <li class="exp-bullet">Investigated transonic buffet and shock-wave/boundary-layer interaction, presenting findings to Chief Engineers in technical design reviews.</li>
+                                <li class="exp-bullet">Conducted a ground-plane CFD study to investigate how ground-plane size influences the ground effect measured in wind-tunnel testing.</li>
+                                <li class="exp-bullet">Modelled watertight geometries in CATIA V5, refined meshes in HeldenMesh and ran cases through an automated in-house CFD solver.</li>
+                                <li class="exp-bullet">Supported low-speed wind-tunnel testing up to M0.32 at 3 bar, validating results against historical data to assess repeatability and identify anomalies.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Lead Drone Engineer and Team Manager at UCL Rover Team -->
+                    <div class="exp-card">
+                        <div>
+                            <div class="exp-card-header">
+                                <div>
+                                    <h4 class="item-h3">Lead Drone Engineer and Team Manager</h4>
+                                    <p class="exp-card-company">UCL Rover Team</p>
+                                </div>
+                                <div class="exp-card-meta">
+                                    <span class="mono-accent">February 2025 – Present</span>
+                                    <span class="mono-label" style="font-size: 12px;">London, UK</span>
+                                </div>
+                            </div>
+                            <ul class="exp-bullets">
+                                <li class="exp-bullet">Managing an interdisciplinary team of 30 students building a Mars rover and drone for the European Rover Challenge, using weekly meetings to track progress.</li>
+                                <li class="exp-bullet">Designing an autonomous drone to fly in a Martian environment, modelling the frame in Fusion 360 and using CFD in Ansys Fluent to justify propeller choices.</li>
+                                <li class="exp-bullet">Modelling control systems in Simulink, integrating ArUco marker detection to achieve landings on a 1 x 1 m pad with Raspberry Pi.</li>
+                                <li class="exp-bullet">Designed two PCBs in KiCad, for the battery-management and robotic-arm systems.</li>
+                                <li class="exp-bullet">Tested six brushless steering motors and reflashed their speed controllers to fix malfunctions on the rover.</li>
+                                <li class="exp-bullet">Increased accuracy of the robotic arm by 25% by programming its calibration sequence on ESP32 and Arduino Mega microcontrollers.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Virtual Internship at GE Aerospace -->
+                    <div class="exp-card">
+                        <div>
+                            <div class="exp-card-header">
+                                <div>
+                                    <h4 class="item-h3">Virtual Internship – Explore Engineering Programme</h4>
+                                    <p class="exp-card-company">GE Aerospace, Inc.</p>
+                                </div>
+                                <div class="exp-card-meta">
+                                    <span class="mono-accent">July 2025 – September 2025</span>
+                                    <span class="mono-label" style="font-size: 12px;">Virtual</span>
+                                </div>
+                            </div>
+                            <ul class="exp-bullets">
+                                <li class="exp-bullet">Compared energy sources for propulsion systems (SAF, LH2, LNG, etc.) by calculating cost, energy density and emissions per MJ.</li>
+                                <li class="exp-bullet">Calculated and plotted fan tip velocities up to M1.5 for engines with compression ratios of 50:1 using MATLAB.</li>
+                                <li class="exp-bullet">Prepared presentation on limitations of bypass / compression ratios in turbofan engines (e.g. fan diameter, noise, material stress).</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- PROJECTS Section (featured) -->
-        <section class="section-bleed" id="projects">
+        <section class="section-bleed section-alt" id="projects">
             <div class="page-container">
                 <div class="mb-10 border-b pb-6">
                     <h2 class="section-title-h2">Featured Projects</h2>
@@ -218,7 +297,7 @@
 
                     <article class="project-card project-card--featured">
                         <div class="project-card-img-wrap" id="img-wrap-quadcopter" onclick="location.href='projects/quadcopter.html'">
-                            <video class="card-video" src="media/quadcopter-hover.mp4" poster="images/projects/quadcopter.jpg" muted loop playsinline preload="metadata" aria-label="Quadcopter hovering during an early flight test"></video>
+                            <video class="card-video" src="media/quadcopter-flying.mp4" poster="images/projects/quadcopter.jpg" muted loop playsinline preload="metadata" aria-label="Quadcopter taking off, flying and landing indoors"></video>
                             <button type="button" class="card-video-btn" aria-label="Pause video"><i class="fa-solid fa-pause"></i></button>
                         </div>
                         <div class="project-card-body">
@@ -339,86 +418,6 @@
                             <span class="pill-chip">G-Code</span>
                         </div>
                     </article>
-                </div>
-                <a href="#earlier-projects" class="pill-btn project-more-link">See earlier projects &darr;</a>
-            </div>
-        </section>
-
-        <!-- PROFESSIONAL EXPERIENCE Section -->
-        <section class="section-bleed section-alt" id="experience">
-            <div class="page-container">
-                <div class="mb-10 border-b pb-6">
-                    <h2 class="section-title-h2">Professional Experience</h2>
-                </div>
-
-                <div class="exp-grid" id="experience-container">
-                    <!-- Aerodynamics Engineering Intern at Boeing -->
-                    <div class="exp-card">
-                        <div>
-                            <div class="exp-card-header">
-                                <div>
-                                    <h4 class="item-h3">Aerodynamics Engineering Intern</h4>
-                                    <p class="exp-card-company">Boeing Commercial Airplanes</p>
-                                </div>
-                                <div class="exp-card-meta">
-                                    <span class="mono-accent">June 2026 – September 2026</span>
-                                    <span class="mono-label" style="font-size: 12px;">Farnborough, UK</span>
-                                </div>
-                            </div>
-                            <ul class="exp-bullets">
-                                <li class="exp-bullet">Contributed to a Python package for SPOD/DMD modal analysis, used to post-process URANS simulations of the NASA Common Research Model (CRM).</li>
-                                <li class="exp-bullet">Investigated transonic buffet and shock-wave/boundary-layer interaction, presenting findings to Chief Engineers in technical design reviews.</li>
-                                <li class="exp-bullet">Conducted a ground-plane CFD study to investigate how ground-plane size influences the ground effect measured in wind-tunnel testing.</li>
-                                <li class="exp-bullet">Modelled watertight geometries in CATIA V5, refined meshes in HeldenMesh and ran cases through an automated in-house CFD solver.</li>
-                                <li class="exp-bullet">Supported low-speed wind-tunnel testing up to M0.32 at 3 bar, validating results against historical data to assess repeatability and identify anomalies.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Lead Drone Engineer and Team Manager at UCL Rover Team -->
-                    <div class="exp-card">
-                        <div>
-                            <div class="exp-card-header">
-                                <div>
-                                    <h4 class="item-h3">Lead Drone Engineer and Team Manager</h4>
-                                    <p class="exp-card-company">UCL Rover Team</p>
-                                </div>
-                                <div class="exp-card-meta">
-                                    <span class="mono-accent">February 2025 – Present</span>
-                                    <span class="mono-label" style="font-size: 12px;">London, UK</span>
-                                </div>
-                            </div>
-                            <ul class="exp-bullets">
-                                <li class="exp-bullet">Managing an interdisciplinary team of 30 students building a Mars rover and drone for the European Rover Challenge, using weekly meetings to track progress.</li>
-                                <li class="exp-bullet">Designing an autonomous drone to fly in a Martian environment, modelling the frame in Fusion 360 and using CFD in Ansys Fluent to justify propeller choices.</li>
-                                <li class="exp-bullet">Modelling control systems in Simulink, integrating ArUco marker detection to achieve landings on a 1 x 1 m pad with Raspberry Pi.</li>
-                                <li class="exp-bullet">Designed two PCBs in KiCad, for the battery-management and robotic-arm systems.</li>
-                                <li class="exp-bullet">Tested six brushless steering motors and reflashed their speed controllers to fix malfunctions on the rover.</li>
-                                <li class="exp-bullet">Increased accuracy of the robotic arm by 25% by programming its calibration sequence on ESP32 and Arduino Mega microcontrollers.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Virtual Internship at GE Aerospace -->
-                    <div class="exp-card">
-                        <div>
-                            <div class="exp-card-header">
-                                <div>
-                                    <h4 class="item-h3">Virtual Internship – Explore Engineering Programme</h4>
-                                    <p class="exp-card-company">GE Aerospace, Inc.</p>
-                                </div>
-                                <div class="exp-card-meta">
-                                    <span class="mono-accent">July 2025 – September 2025</span>
-                                    <span class="mono-label" style="font-size: 12px;">Virtual</span>
-                                </div>
-                            </div>
-                            <ul class="exp-bullets">
-                                <li class="exp-bullet">Compared energy sources for propulsion systems (SAF, LH2, LNG, etc.) by calculating cost, energy density and emissions per MJ.</li>
-                                <li class="exp-bullet">Calculated and plotted fan tip velocities up to M1.5 for engines with compression ratios of 50:1 using MATLAB.</li>
-                                <li class="exp-bullet">Prepared presentation on limitations of bypass / compression ratios in turbofan engines (e.g. fan diameter, noise, material stress).</li>
-                            </ul>
-                        </div>
-                    </div>
                 </div>
             </div>
         </section>
@@ -700,7 +699,7 @@
     </div>
 
     <!-- Scripts -->
-    <script src="js/data.js?v=20261231d"></script>
-    <script src="js/app.js?v=20261231d"></script>
+    <script src="js/data.js?v=20261231e"></script>
+    <script src="js/app.js?v=20261231e"></script>
 </body>
 </html>
